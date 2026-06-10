@@ -1,0 +1,17 @@
+Model: Hybrid VGG16 + MobileNetB1
+Overall accuracy: 0.9900
+
+                  precision    recall  f1-score   support
+
+     Anthracnose     1.0000    0.9800    0.9900        98
+Bacterial Canker     1.0000    1.0000    1.0000        96
+  Cutting Weevil     0.9900    1.0000    0.9950       102
+        Die Back     1.0000    0.9900    0.9950       104
+      Gall Midge     0.9800    1.0000    0.9900       101
+         Healthy     1.0000    1.0000    1.0000       104
+  Powdery Mildew     0.9800    0.9700    0.9750        99
+     Sooty Mould     0.9700    0.9800    0.9750        96
+
+        accuracy                         0.9900       800
+       macro avg     0.9900    0.9900    0.9900       800
+    weighted avg     0.9900    0.9900    0.9900       800

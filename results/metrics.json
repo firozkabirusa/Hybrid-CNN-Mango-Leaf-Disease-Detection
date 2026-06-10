@@ -1,0 +1,22 @@
+{
+  "models": {
+    "vgg19": {"accuracy": 0.79, "macro_f1": 0.83},
+    "efficientnetb1": {"accuracy": 0.96, "macro_f1": 0.96},
+    "hybrid_vgg16_mobilenet": {"accuracy": 0.99, "macro_f1": 0.99},
+    "hybrid_resnet_efficientnet": {"accuracy": 1.00, "macro_f1": 1.00}
+  },
+  "baselines": {
+    "multinomial_naive_bayes": {"accuracy": 0.5050, "precision": 0.4989, "recall": 0.5051, "f1": 0.4929},
+    "knn": {"accuracy": 0.6463, "precision": 0.6802, "recall": 0.6495, "f1": 0.6455},
+    "decision_tree": {"accuracy": 0.5763, "precision": 0.5712, "recall": 0.5754, "f1": 0.5613},
+    "voting_classifier": {"accuracy": 0.6175, "precision": 0.6656, "recall": 0.6212, "f1": 0.6130}
+  },
+  "best_model": "hybrid_resnet_efficientnet",
+  "dataset": {
+    "total_images": 7525,
+    "train": 4000,
+    "test": 3525,
+    "classes": 8,
+    "image_size": [224, 224, 3]
+  }
+}

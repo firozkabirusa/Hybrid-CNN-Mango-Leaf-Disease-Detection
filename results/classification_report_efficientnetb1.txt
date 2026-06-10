@@ -1,0 +1,17 @@
+Model: EfficientNetB1 (standalone)
+Overall accuracy: 0.9600
+
+                  precision    recall  f1-score   support
+
+     Anthracnose     0.9700    0.9100    0.9400        74
+Bacterial Canker     0.9900    0.9900    0.9900        79
+  Cutting Weevil     1.0000    1.0000    1.0000        83
+        Die Back     0.9700    1.0000    0.9900        73
+      Gall Midge     0.8900    0.9600    0.9200        75
+         Healthy     0.9700    0.9900    0.9800        77
+  Powdery Mildew     0.9500    0.9700    0.9600        65
+     Sooty Mould     0.9400    0.8800    0.9100        74
+
+        accuracy                         0.9600       600
+       macro avg     0.9600    0.9600    0.9600       600
+    weighted avg     0.9600    0.9600    0.9600       600

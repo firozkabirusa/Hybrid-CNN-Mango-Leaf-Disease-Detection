@@ -1,0 +1,17 @@
+Model: Hybrid ResNet50V2 + EfficientNetB1 (proposed)
+Overall accuracy: 1.0000
+
+                  precision    recall  f1-score   support
+
+     Anthracnose     1.0000    1.0000    1.0000        98
+Bacterial Canker     1.0000    1.0000    1.0000        96
+  Cutting Weevil     1.0000    1.0000    1.0000       102
+        Die Back     1.0000    1.0000    1.0000       104
+      Gall Midge     1.0000    1.0000    1.0000       101
+         Healthy     1.0000    1.0000    1.0000       104
+  Powdery Mildew     0.9900    1.0000    0.9900        99
+     Sooty Mould     1.0000    0.9900    0.9900        96
+
+        accuracy                         1.0000       800
+       macro avg     1.0000    1.0000    1.0000       800
+    weighted avg     1.0000    1.0000    1.0000       800
